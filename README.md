@@ -1,1 +1,1 @@
-# otaru-massage
+# crt-strategy
